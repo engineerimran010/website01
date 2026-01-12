@@ -1,0 +1,33 @@
+
+.skills {
+  display: flex;
+  text-align: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+.section {
+
+    text-align: center;
+    color: #04707e;
+    font-size: 32px;
+    margin-bottom: 20px;
+    
+    }
+
+.skills span {
+  margin-top: 40px;
+ 
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: 1px solid #28585e;
+  background: rgba(45, 85, 90, 0.1);
+  font-size: 15px;
+  
+}
+
+.skills span:hover {
+  background:  #04707e;
+  color: black;
+}
+

@@ -1,0 +1,29 @@
+.about{
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: rgb(41, 34, 34);
+  padding: 20px;
+text-size-adjust :auto;
+  margin: 60px;
+  border-radius: 18px;
+  text-align: center;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(3);
+  -webkit-backdrop-filter: blur(3);
+}
+.about h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: aliceblue;
+}
+.about p {
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 800px;
+
+}
